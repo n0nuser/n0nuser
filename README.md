@@ -26,9 +26,9 @@ Downloading https://pablogonzalez.me/packages/n0nuser-2.0.0-py3-none-any.whl (24
 **📝 Latest Blog Posts**
 
 <!-- BLOG-POST-LIST:START -->
+- [asyncio backpressure: bound the queue before it eats your memory](https://pablogonzalez.me/posts/asyncio-backpressure/)
 - [Monorepo vs Multi-Repo: A Fair Comparison](https://pablogonzalez.me/posts/monorepo-vs-multi-repo/)
 - [Git Flow vs Trunk-Based Development: A Fair Comparison](https://pablogonzalez.me/posts/gitflow-vs-trunk-based/)
 - [My AI Agent Setup &lpar;October 2026&rpar;](https://pablogonzalez.me/posts/ai-agent-setup/)
 - [An Opinionated Python Code Review Guide](https://pablogonzalez.me/posts/python-code-review-guide/)
-- [From Programmers to Orchestrators](https://pablogonzalez.me/posts/programmers-to-orchestrators/)
 <!-- BLOG-POST-LIST:END -->
